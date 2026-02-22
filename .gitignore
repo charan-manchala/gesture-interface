@@ -1,4 +1,22 @@
-venv/
+# Python
 __pycache__/
 *.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
 .vscode/
+
+# Logs
+*.log
+
+# Screenshots output
+screenshots/*
+!screenshots/.gitkeep
